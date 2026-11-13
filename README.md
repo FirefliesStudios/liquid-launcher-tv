@@ -10,6 +10,8 @@ A fast, minimal liquid-glass launcher for Android TV and Google TV. Zero clutter
 
 **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.jd.liquidlauncher.tv)**
 
+**Current version: 1.5** (shown in the app under **Settings → About**).
+
 Requires **Android 9 (API 28)** or newer. Built for Android TV, Google TV, Chromecast with Google TV, and Google TV Streamer.
 
 ---
@@ -18,9 +20,10 @@ Requires **Android 9 (API 28)** or newer. Built for Android TV, Google TV, Chrom
 
 ### Home screen
 - **Top bar** — Minimal (the time, 12h/24h) or Custom with weather, search, the date and app shortcuts; the options button opens Preferences, Wi-Fi, Display & Sound, Screensaver, Google TV Home and System Settings
-- **Continue Watching** — full-screen carousel of what to watch next from your streaming apps, with Immersive Mode, title size and description length
+- **Continue Watching** — full-screen carousel of what to watch next from your streaming apps, with the time left beside Play ("42 min left"), Immersive Mode, title size and description length
+- **Suggestions** — picks from your apps' own rows (SmartTube History, Jellyfin Next up…), shown after Continue Watching; choose the apps in Settings → Home Screen
 - **Dock** — your six favourite apps, fully reorderable, over a liquid-glass background
-- **App grid** — everything else, with the dock sliding up as you scroll down
+- **App grid** — everything else, with the dock sliding up as you scroll down and the focused app's name under it
 - **Folders** — as many as you like, each holding any number of apps
 
 ### Make it yours
@@ -88,12 +91,6 @@ Purchases and refunds are handled by Google Play, not here: [Google Play refunds
 Release notes are published under [**Releases**](../../releases).
 
 The app is distributed **exclusively through Google Play**. No APKs are published here — builds obtained anywhere else are not ours and are not supported.
-
----
-
-## Privacy
-
-See [PRIVACY.md](PRIVACY.md).
 
 ---
 
