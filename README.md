@@ -10,6 +10,8 @@ A fast, minimal liquid-glass launcher for Android TV and Google TV. Zero clutter
 
 **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.jd.liquidlauncher.tv)**
 
+**[Try it in your browser](https://fireflies-studios.ca/liquid-launcher-tv/try.html)** — play with the home screen, themes, wallpapers and screensavers before you install, on a computer or a phone.
+
 **Current version: 1.5** (shown in the app under **Settings → About**).
 
 Requires **Android 9 (API 28)** or newer. Built for Android TV, Google TV, Chromecast with Google TV, and Google TV Streamer.
