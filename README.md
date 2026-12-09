@@ -14,7 +14,7 @@ A fast, minimal liquid-glass launcher for Android TV and Google TV. Zero clutter
 
 <p align="center"><b><a href="https://fireflies-studios.ca/liquid-launcher-tv/try.html">Try it in your browser</a></b> — play with the home screen, themes, wallpapers and screensavers before you install, on a computer or a phone.</p>
 
-**Current version: 1.5** (shown in the app under **Settings → About**).
+**Current version: 1.6.1** (shown in the app under **Preferences → About**).
 
 Requires **Android 9 (API 28)** or newer. Built for Android TV, Google TV, Chromecast with Google TV, and Google TV Streamer.
 
@@ -25,10 +25,11 @@ Requires **Android 9 (API 28)** or newer. Built for Android TV, Google TV, Chrom
 ### Home screen
 - **Top bar** — Minimal (the time, 12h/24h) or Custom with weather, search, the date and app shortcuts; the options button opens Preferences, Wi-Fi, Display & Sound, Screensaver, Google TV Home and System Settings
 - **Continue Watching** — full-screen carousel of what to watch next from your streaming apps, with the time left beside Play ("42 min left"), Immersive Mode, title size and description length
-- **Suggestions** — picks from your apps' own rows (SmartTube History, Jellyfin Next up…), shown after Continue Watching; choose the apps in Settings → Home Screen
+- **Suggestions** — picks from your apps' own rows (SmartTube History, Jellyfin Next up…), shown after Continue Watching; choose the apps in Preferences → Home Screen
 - **Dock** — your six favourite apps, fully reorderable, over a liquid-glass background
 - **App grid** — everything else, with the dock sliding up as you scroll down and the focused app's name under it
 - **Folders** — as many as you like, each holding any number of apps
+- **Live Weather** — your city's sky on the home screen or the screensaver: sun, cloud, rain, snow, fog and storms by time of day, and solar and lunar eclipses when you can see them from your city
 
 ### Make it yours
 - Icon pack support, plus per-app icons with search across the whole pack
@@ -40,6 +41,7 @@ Requires **Android 9 (API 28)** or newer. Built for Android TV, Google TV, Chrom
 - App Manager — choose your six favourites, organise folders, hide apps without uninstalling (Show All brings every hidden app back)
 
 ### Controls
+- Easy setup: set it as your default launcher, then the HOME button; **Preferences → Set up** shows what's left to finish
 - Hold **OK** on any app card for Move, Add to Folder, App Info, Change Icon and App Manager
 - Optional Back button override
 - Optional Home button override — the default-launcher role, or the accessibility service on TVs where the built-in launcher takes priority for the HOME key
@@ -56,7 +58,7 @@ HDMI and AV inputs appear as regular cards and can be moved or hidden like any a
 
 ## Premium
 
-Most of the launcher is free. A one-time **$6.99** purchase unlocks seven extras, and four top bar shortcuts instead of two:
+Most of the launcher is free. A one-time **$6.99** purchase unlocks eight extras, and four top bar shortcuts instead of two:
 
 | Feature | What it does |
 |---|---|
@@ -67,6 +69,7 @@ Most of the launcher is free. A one-time **$6.99** purchase unlocks seven extras
 | **Ambient Mode** | photo wallpapers in the screensaver |
 | **Pick Wallpaper** | use your own image as the background |
 | **Pick Video Wallpaper** | play a looping video behind the launcher |
+| **Live Weather** | your city's weather as the background, on the home screen, the screensaver or both |
 
 No subscription. No ads. No tracking.
 
@@ -100,7 +103,7 @@ The app is distributed **exclusively through Google Play**. No APKs are publishe
 
 ## Privacy
 
-Full policy: [PRIVACY.md](PRIVACY.md). Short version: no accounts, no analytics, no ads, no tracking, and nothing about you is stored on any server. Two optional features make network requests — screensaver weather, which only ever knows the city you type in yourself, and Ambient Mode photos. Neither reports anything about you, and with both off the app never goes online.
+Full policy: [PRIVACY.md](PRIVACY.md). Short version: no accounts, no analytics, no ads, no tracking, and nothing about you is stored on any server. Two optional features make network requests — weather (top bar, screensaver and Live Weather), which only ever knows the city you type in yourself, and Ambient Mode photos. Neither reports anything about you, and with both off the app never goes online.
 
 ---
 
@@ -113,6 +116,6 @@ Built with Kotlin, Jetpack Compose, and Material 3 for TV.
 - [Open-Meteo](https://open-meteo.com/) — weather data — CC BY 4.0
 - [Unsplash](https://unsplash.com/) — screensaver photography
 
-Full attributions are in the app under **Settings → About → Licenses & Credits**.
+Full attributions are in the app under **Preferences → About → Licenses & Credits**.
 
 App icons and trademarks are the property of their respective owners. Liquid Launcher TV is not affiliated with or endorsed by any third-party brand.
