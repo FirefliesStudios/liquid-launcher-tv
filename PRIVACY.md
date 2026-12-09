@@ -1,6 +1,6 @@
 # Privacy Policy — Liquid Launcher TV
 
-**Last updated:** 16 August 2026
+**Last updated:** 9 December 2026
 
 The published version of this policy — the one referenced by the Google Play
 listing — lives at
@@ -31,13 +31,13 @@ None of this is uploaded, backed up to us, or shared with anyone.
 
 Two features can cause the app to make a network request. Neither involves an account, and neither reports anything about you to us — we run no servers.
 
-### Screensaver weather
+### Weather
 
-There's no GPS, no location permission, and no IP lookup — your location is never detected. If you want weather on the screensaver, you manually type a city and pick it from a list. That single choice is the only location information the app ever has.
+There's no GPS, no location permission, and no IP lookup — your location is never detected. If you want weather on the screensaver, in the top bar or as Live Weather, you manually type a city and pick it from a list. That single choice is the only location information the app ever has.
 
-The city name you type is briefly sent to Open-Meteo to look up matching places. Once you pick one, it's saved on your TV, and the screensaver sends those coordinates to Open-Meteo about every 30 minutes to fetch current conditions — nothing else, and nowhere else.
+The city name you type is briefly sent to Open-Meteo to look up matching places. Once you pick one, it's saved on your TV, and while the screensaver, the top bar or Live Weather shows weather, those coordinates are sent to Open-Meteo about every 30 minutes to fetch current conditions — nothing else, and nowhere else.
 
-If you don't set a weather location, the screensaver never makes any network requests at all. To clear one: Settings → Appearance → **Weather Location** → *Turn off weather*.
+If you don't set a weather location, no weather is ever fetched. To clear one: Preferences → Screensaver → **Weather Location** → *Turn off weather*.
 
 ### Ambient Mode photos
 
@@ -78,10 +78,10 @@ Refunds are handled by Google Play: https://support.google.com/googleplay/answer
 
 | What the app can do | Why, and when |
 |---|---|
-| Use the internet | Only to fetch screensaver weather and Ambient Mode photos. With both off, the app never connects to anything. |
+| Use the internet | Only to fetch weather and Ambient Mode photos. With both off, the app never connects to anything. |
 | Read and update your TV's "watch next" list | To show Continue Watching, and to remove an entry when you ask it to. This list lives on your TV and is written by your streaming apps. |
 | Read photos and videos on this device | Only while you're choosing your own wallpaper. The file you pick stays on your TV. |
-| Start when your TV boots | Only if you turn on "Start on Boot" in Settings. |
+| Start when your TV boots | Only if you turn on "Start on Boot" in Preferences → Controls. |
 
 The app does **not** request `QUERY_ALL_PACKAGES`. To show your apps it uses a scoped `<queries>` declaration, so it can see only apps that publish a launcher or TV-input entry point — not your full installed-app list.
 
