@@ -66,6 +66,18 @@ It collects nothing, stores nothing, and transmits nothing. The service is off u
 
 ---
 
+## Now Playing and notification access
+
+Now Playing shows what is playing on your TV (Spotify, YouTube Music, Plex or any app with playback controls) and lets you pause or skip it from the top bar. Android only lets an app see the TV's players while it has **notification access**, so Now Playing asks you to turn that on, after a screen explaining why.
+
+- **It never reads your notifications.** The access is used only to ask Android which player is playing: its title, artist, artwork and position, and the name and icon of the app playing it.
+- It sends that player only play, pause, next and previous, and only when you press them.
+- What is playing is shown and then forgotten: it is never saved, logged or sent anywhere, and the artwork comes from the player itself, not from the internet.
+
+Now Playing stays off unless you turn it on. You can turn off notification access at any time in your TV's Settings › Apps › Special app access › Notification access.
+
+---
+
 ## Purchases
 
 Premium is a one-time in-app purchase processed entirely by **Google Play Billing**. We never see or receive your payment details. Your purchase is validated on-device and recorded as a single flag in encrypted local storage.
@@ -81,6 +93,7 @@ Refunds are handled by Google Play: https://support.google.com/googleplay/answer
 | Use the internet | Only to fetch weather and Ambient Mode photos. With both off, the app never connects to anything. |
 | Read and update your TV's "watch next" list | To show Continue Watching, and to remove an entry when you ask it to. This list lives on your TV and is written by your streaming apps. |
 | Read photos and videos on this device | Only while you're choosing your own wallpaper. The file you pick stays on your TV. |
+| See what is playing (notification access) | Only if you turn on Now Playing. Used to show and control the playing app; notifications are never read. |
 | Start when your TV boots | Only if you turn on "Start on Boot" in Preferences → Controls. |
 
 The app does **not** request `QUERY_ALL_PACKAGES`. To show your apps it uses a scoped `<queries>` declaration, so it can see only apps that publish a launcher or TV-input entry point — not your full installed-app list.
