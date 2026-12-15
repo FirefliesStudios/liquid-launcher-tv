@@ -139,6 +139,8 @@ Built with Kotlin, Jetpack Compose, and Material 3 for TV.
 
 - Backdrop — the liquid-glass effect — Apache 2.0
 - [Coil](https://coil-kt.github.io/coil/) — image loading — Apache 2.0
+- [Media3](https://developer.android.com/media/media3) — video wallpapers — Apache 2.0
+- [Hilt](https://dagger.dev/hilt/) — dependency injection — Apache 2.0
 - [Open-Meteo](https://open-meteo.com/) — weather data — CC BY 4.0
 - [Unsplash](https://unsplash.com/) — screensaver photography
 
