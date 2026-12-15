@@ -66,7 +66,7 @@ It collects nothing, stores nothing, and transmits nothing. The service is off u
 
 ---
 
-## Now Playing and notification access
+## Now Playing and notification access (coming in 1.7)
 
 Now Playing shows what is playing on your TV (Spotify, YouTube Music, Plex or any app with playback controls) and lets you pause or skip it from the top bar. Android only lets an app see the TV's players while it has **notification access**, so Now Playing asks you to turn that on, after a screen explaining why.
 
@@ -93,7 +93,7 @@ Refunds are handled by Google Play: https://support.google.com/googleplay/answer
 | Use the internet | Only to fetch weather and Ambient Mode photos. With both off, the app never connects to anything. |
 | Read and update your TV's "watch next" list | To show Continue Watching, and to remove an entry when you ask it to. This list lives on your TV and is written by your streaming apps. |
 | Read photos and videos on this device | Only while you're choosing your own wallpaper. The file you pick stays on your TV. |
-| See what is playing (notification access) | Only if you turn on Now Playing. Used to show and control the playing app; notifications are never read. |
+| See what is playing (notification access, coming in 1.7) | Only if you turn on Now Playing. Used to show and control the playing app; notifications are never read. |
 | Start when your TV boots | Only if you turn on "Start on Boot" in Preferences → Controls. |
 
 The app does **not** request `QUERY_ALL_PACKAGES`. To show your apps it uses a scoped `<queries>` declaration, so it can see only apps that publish a launcher or TV-input entry point — not your full installed-app list.
