@@ -2,7 +2,7 @@
 
 An ad-free launcher for Android TV and Google TV. No sponsored rows, just your apps and what you're watching, behind a liquid-glass home screen. Fast, minimal, and all from your remote.
 
-![Liquid Launcher TV home screen](assets/play-hero.png)
+![Liquid Launcher TV home screen: Continue Watching, the dock, the app grid and a folder](assets/home.gif)
 
 <p align="center">
   <img src="assets/screens/continue-watching.jpg" alt="Continue Watching" width="49%">
