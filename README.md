@@ -29,9 +29,12 @@ An ad-free launcher for Android TV and Google TV. No sponsored rows, just your a
 
 **Coming in 1.7:**
 - **Widgets** — weather, analog and world clocks, and sunrise and sunset on your home screen; Premium adds calendar, moon phase, countdown, year progress and sky events
-- **Now Playing** — see and control what's playing from the top bar
+- **Now Playing** (Premium) — see and control what's playing from the top bar
 - **Your own picture as wallpaper** — now free
 - **Liquid glass on Android 9–12** — the dock and widgets bend the picture behind them, as they already do on Android 13+
+- **Hide App** in the hold-OK menu
+- **Show Apps Below the Dock** — turn it off to show only the dock; DOWN from the dock still opens your apps
+- **Lots of performance improvements**
 
 Requires **Android 9 (API 28)** or newer. Built for Android TV, Google TV, Chromecast with Google TV, and Google TV Streamer.
 
