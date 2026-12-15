@@ -129,7 +129,7 @@ The app is distributed **exclusively through Google Play**. No APKs are publishe
 
 ## Privacy
 
-Full policy: [PRIVACY.md](PRIVACY.md). Short version: no accounts, no analytics, no ads, no tracking, and nothing about you is stored on any server. Two optional features make network requests — weather (top bar, screensaver and Live Weather), which only ever knows the city you type in yourself, and Ambient Mode photos. Neither reports anything about you, and with both off the app never goes online.
+Full policy: [PRIVACY.md](PRIVACY.md). Short version: no accounts, no analytics, no ads, no tracking, and nothing about you is stored on any server. Three things make network requests — weather (top bar, screensaver and Live Weather), which only ever knows the city you type in yourself; Ambient Mode photos; and Continue Watching artwork, downloaded from the streaming services' own image servers. None reports anything about you.
 
 ---
 

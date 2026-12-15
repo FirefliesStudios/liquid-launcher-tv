@@ -1,6 +1,6 @@
 # Privacy Policy — Liquid Launcher TV
 
-**Last updated:** 9 December 2026
+**Last updated:** 15 December 2026
 
 The published version of this policy — the one referenced by the Google Play
 listing — lives at
@@ -23,13 +23,13 @@ All of the following is stored locally on your TV and never transmitted anywhere
 - The list of apps installed on your TV, read from the system so the launcher can display them
 - "Continue Watching" entries, read from the system TV provider that your streaming apps write to
 
-None of this is uploaded, backed up to us, or shared with anyone.
+None of this is uploaded, backed up to us, or shared with anyone. If Android's own backup is turned on for your Google account, Android may include these settings in your TV's backup, which Google keeps for you; we never see it. Whether you've unlocked Premium is never part of that backup.
 
 ---
 
 ## What leaves your device
 
-Two features can cause the app to make a network request. Neither involves an account, and neither reports anything about you to us — we run no servers.
+Three things can cause the app to make a network request. None involves an account, and none reports anything about you to us — we run no servers.
 
 ### Weather
 
@@ -41,7 +41,11 @@ If you don't set a weather location, no weather is ever fetched. To clear one: P
 
 ### Ambient Mode photos
 
-If **Ambient Mode** is enabled, the screensaver loads photographs from Unsplash (`images.unsplash.com`). These are ordinary image downloads and carry no information about you beyond what any web request necessarily reveals. With Ambient Mode off, no photos are fetched.
+With **Ambient Mode** on, the screensaver shows photographs from Unsplash (`images.unsplash.com`); the next one is downloaded ahead of time while the home screen is up, so the screensaver opens on it. These are ordinary image downloads and carry no information about you beyond what any web request necessarily reveals. With Ambient Mode off, no photos are fetched.
+
+### Continue Watching artwork
+
+Each Continue Watching row comes with the address of its artwork, chosen by the streaming app that shared it. The app downloads that picture from the address given, usually the streaming service's own image server, as the service's own app would. Like any web request, that tells the server your IP address; nothing else is sent.
 
 Third-party services used:
 
@@ -49,6 +53,7 @@ Third-party services used:
 |---|---|---|---|
 | Open-Meteo | the city name you type, then the coordinates you chose | only if you set a weather location | https://open-meteo.com/en/terms |
 | Unsplash | nothing beyond the image request itself | only with Ambient Mode on | https://unsplash.com/privacy |
+| Your streaming apps' image servers | nothing beyond the image request itself | while Continue Watching shows their rows | the streaming service's own policy |
 
 ---
 
@@ -59,7 +64,7 @@ The app includes an optional accessibility service used for a single purpose: le
 It is deliberately scoped as narrowly as the platform allows:
 
 - **It cannot read screen content.** The service declares `canRetrieveWindowContent="false"`, so the system never provides it with the text or contents of any window.
-- It receives only `typeWindowStateChanged` events, and only from four packages: the Google TV / Android TV launchers and Liquid Launcher itself.
+- It receives only `typeWindowStateChanged` events, and only for your TV's built-in launcher and Liquid Launcher itself.
 - It filters key events solely to detect the Home key press. Nothing else is read; the Back button override is handled inside the app and never involves this service.
 
 It collects nothing, stores nothing, and transmits nothing. The service is off unless you enable it, and you can disable it at any time in your TV's Accessibility settings.
@@ -90,15 +95,15 @@ Refunds are handled by Google Play: https://support.google.com/googleplay/answer
 
 | What the app can do | Why, and when |
 |---|---|
-| Use the internet | Only to fetch weather and Ambient Mode photos. With both off, the app never connects to anything. |
+| Use the internet | Only to fetch weather, Ambient Mode photos, and Continue Watching artwork from the streaming services' own image servers. With weather and Ambient Mode off and Continue Watching off or empty, the app never connects to anything. |
 | Read and update your TV's "watch next" list | To show Continue Watching, and to remove an entry when you ask it to. This list lives on your TV and is written by your streaming apps. |
-| Read photos and videos on this device | Only while you're choosing your own wallpaper. The file you pick stays on your TV. |
+| Read photos and videos on this device | Only while you're choosing a wallpaper, a video wallpaper, or your own picture for an app. Only the files you pick are read, and they stay on your TV. |
 | See what is playing (notification access, coming in 1.7) | Only if you turn on Now Playing. Used to show and control the playing app; notifications are never read. |
 | Start when your TV boots | Only if you turn on "Start on Boot" in Preferences → Controls. |
 
 The app does **not** request `QUERY_ALL_PACKAGES`. To show your apps it uses a scoped `<queries>` declaration, so it can see only apps that publish a launcher or TV-input entry point — not your full installed-app list.
 
-Media you select as a wallpaper stays on your device and is never uploaded.
+Pictures and videos you pick are read only to show them. A picture you pick for an app is copied into the app's own storage on the TV, so it keeps working if the original is deleted. None of them is ever uploaded or sent anywhere.
 
 ---
 
