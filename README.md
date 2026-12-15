@@ -9,6 +9,8 @@ An ad-free launcher for Android TV and Google TV. No sponsored rows, just your a
   <img src="assets/screens/live-weather.jpg" alt="Live Weather: a lunar eclipse" width="49%">
   <img src="assets/screens/folder.jpg" alt="A folder" width="49%">
   <img src="assets/screens/transparent-icons.jpg" alt="Transparent icons" width="49%">
+  <img src="assets/screens/quick-panel.jpg" alt="Quick Panel" width="49%">
+  <img src="assets/screens/ambient-mode.jpg" alt="Ambient Mode screensaver" width="49%">
 </p>
 
 ---
