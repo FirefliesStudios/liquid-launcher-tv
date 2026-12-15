@@ -1,8 +1,15 @@
 # Liquid Launcher TV
 
-A fast, minimal liquid-glass launcher for Android TV and Google TV. Zero clutter, smooth navigation, deep customization — all from your remote.
+An ad-free launcher for Android TV and Google TV. No sponsored rows, just your apps and what you're watching, behind a liquid-glass home screen. Fast, minimal, and all from your remote.
 
 ![Liquid Launcher TV home screen](assets/play-hero.png)
+
+<p align="center">
+  <img src="assets/screens/continue-watching.jpg" alt="Continue Watching" width="49%">
+  <img src="assets/screens/live-weather.jpg" alt="Live Weather: a lunar eclipse" width="49%">
+  <img src="assets/screens/folder.jpg" alt="A folder" width="49%">
+  <img src="assets/screens/transparent-icons.jpg" alt="Transparent icons" width="49%">
+</p>
 
 ---
 
@@ -13,6 +20,8 @@ A fast, minimal liquid-glass launcher for Android TV and Google TV. Zero clutter
 </p>
 
 <p align="center"><b><a href="https://fireflies-studios.ca/liquid-launcher-tv/try.html">Try it in your browser</a></b> — play with the home screen, themes, wallpapers and screensavers before you install, on a computer or a phone.</p>
+
+<p align="center">⭐ <b>Star this repo</b> to help other people find it, and <b>Watch → Custom → Releases</b> to hear about new versions.</p>
 
 **Current version: 1.6.1** (shown in the app under **Preferences → About**).
 
@@ -84,6 +93,12 @@ TV hardware varies enormously and most bugs turn out to be device-specific, so i
 ## Requesting a feature
 
 Use the **Feature request** template. Requests are read, and popular ones tend to get built — no promises on timing.
+
+## Community
+
+- [**Discussions**](../../discussions): questions, tips and setup sharing (issues are for bugs)
+- [**r/LiquidLauncher**](https://www.reddit.com/r/LiquidLauncher/): news and every release's changelog
+- [**YouTube**](https://www.youtube.com/@FirefliesStudiosCA): short how-to videos
 
 ## Support
 
