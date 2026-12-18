@@ -51,9 +51,9 @@ Requires **Android 9 (API 28)** or newer. Built for Android TV, Google TV, Chrom
 - **Top bar** — Minimal (the time, 12h/24h) or Custom with weather, search, the date and app shortcuts; the options button opens Preferences, Wi-Fi, Display & Sound, Screensaver, Google TV Home and System Settings
 - **Continue Watching** — full-screen carousel of what to watch next from your streaming apps, with the time left beside Play ("42 min left"), Immersive Mode, title size and description length
 - **Suggestions** — picks from your apps' own rows (SmartTube History, Jellyfin Next up…), shown after Continue Watching; choose the apps in Preferences → Home Screen
-- **Dock** — your six favourite apps, fully reorderable, over a liquid-glass background
+- **Dock** — your six favourites, apps or whole folders, fully reorderable, over a liquid-glass background
 - **App grid** — everything else, with the dock sliding up as you scroll down and the focused app's name under it
-- **Folders** — as many as you like, each holding any number of apps
+- **Folders** — as many as you like, each holding any number of apps; put one in the dock and a whole group is one press away
 - **Live Weather** — your city's sky on the home screen or the screensaver: sun, cloud, rain, snow, fog and storms by time of day, and solar and lunar eclipses when you can see them from your city
 
 ### Make it yours
@@ -89,9 +89,9 @@ Most of the launcher is free:
 
 | Feature | What you get |
 |---|---|
-| **Liquid glass dock** | your six favourite apps, in any order |
+| **Liquid glass dock** | your six favourites, apps or whole folders, in any order |
 | **App grid** | reorder and hide any app |
-| **Folders** | as many as you like |
+| **Folders** | as many as you like, in the dock or the grid, each holding any number of apps |
 | **App Manager** | favourites, folders and hidden apps in one place |
 | **Continue Watching** | the time left, suggestions from your apps and Immersive Mode |
 | **Top bar** | weather, search, the date and two app shortcuts |
