@@ -1,6 +1,6 @@
-# Liquid Launcher TV
+# Liquid Launcher TV — True Liquid Glass for Android TV & Google TV
 
-An ad-free launcher for Android TV and Google TV. No sponsored rows, just your apps and what you're watching, behind a liquid-glass home screen. Fast, minimal, and all from your remote.
+**A home screen made of liquid glass.** The dock bends and refracts the artwork behind it. No ads, no sponsored rows: just your apps and what you're watching. Fast, minimal, and all from your remote.
 
 ![Liquid Launcher TV home screen: Continue Watching, the dock, the app grid and a folder](assets/home.gif)
 
@@ -41,6 +41,11 @@ Requires **Android 9 (API 28)** or newer. Built for Android TV, Google TV, Chrom
 ---
 
 ## Features
+
+### True liquid glass
+- **It bends, not just blurs** — your wallpaper and posters curve through the edges of the dock
+- **Android 13 and newer today**, and Android 9–12 with 1.7
+- **Rain lands on it** — with Live Weather on your home screen, drops fall on the dock's glass
 
 ### Home screen
 - **Top bar** — Minimal (the time, 12h/24h) or Custom with weather, search, the date and app shortcuts; the options button opens Preferences, Wi-Fi, Display & Sound, Screensaver, Google TV Home and System Settings
