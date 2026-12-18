@@ -81,9 +81,29 @@ HDMI and AV inputs appear as regular cards and can be moved or hidden like any a
 
 ---
 
-## Premium
+## Free and Premium
 
-Most of the launcher is free. A one-time **$6.99** purchase unlocks eight extras, and four top bar shortcuts instead of two:
+### Free, forever
+
+Most of the launcher is free:
+
+| Feature | What you get |
+|---|---|
+| **Liquid glass dock** | your six favourite apps, in any order |
+| **App grid** | reorder and hide any app |
+| **Folders** | as many as you like |
+| **App Manager** | favourites, folders and hidden apps in one place |
+| **Continue Watching** | the time left, suggestions from your apps and Immersive Mode |
+| **Top bar** | weather, search, the date and two app shortcuts |
+| **Quick Panel** | Wi-Fi, display and sound, screensaver and settings |
+| **Themes** | 16 gradient backgrounds |
+| **Screensaver** | clock, date and weather in °C or °F |
+| **Remote buttons** | HOME and Back button override |
+| **Languages** | over 80 |
+
+### Premium, $6.99 once
+
+Everything in Free, plus eight extras and four top bar shortcuts instead of two. Future Premium features are included:
 
 | Feature | What it does |
 |---|---|
