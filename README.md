@@ -2,7 +2,7 @@
 
 **A home screen made of liquid glass.** The dock bends and refracts the artwork behind it. No ads, no sponsored rows: just your apps and what you're watching. Fast, minimal, and all from your remote.
 
-![Liquid Launcher TV home screen: Continue Watching, the dock, the app grid and a folder](assets/home.gif)
+https://github.com/user-attachments/assets/5aa080ed-d2d6-4b44-b9df-e662598982d8
 
 <p align="center">
   <img src="assets/screens/continue-watching.jpg" alt="Continue Watching" width="49%">
